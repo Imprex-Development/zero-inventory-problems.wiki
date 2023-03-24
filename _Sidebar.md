@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/13753840/213902224-92f7e6ec-bc7e-4fea-8c45-154a202004dd.jpg" />
+<img src="https://user-images.githubusercontent.com/13753840/213946932-635d40a3-a278-427c-9e9c-245a89ed12a9.png" />
 
 # Getting started
 * [Home](https://github.com/Imprex-Development/zero-inventory-problems/wiki)
