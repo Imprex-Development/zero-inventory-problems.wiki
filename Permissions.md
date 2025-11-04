@@ -6,6 +6,7 @@
 | `zeroinventoryproblems.notification` | Access to update notifications | ✔️ |
 | `zeroinventoryproblems.pickup` | Pickup unaccessable items | ✔️ |
 | `zeroinventoryproblems.link` | Link your backpack tho share them | ✔️ |
+| `zeroinventoryproblems.lore` | Customize your backpack | ✔️ |
 
 ## Crafting permission
 ### Usage of config key ``craftingPermission``
